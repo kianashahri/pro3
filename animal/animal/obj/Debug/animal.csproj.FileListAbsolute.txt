@@ -1,0 +1,5 @@
+D:\Desktop\animal\animal\bin\Debug\animal.exe.config
+D:\Desktop\animal\animal\bin\Debug\animal.exe
+D:\Desktop\animal\animal\bin\Debug\animal.pdb
+D:\Desktop\animal\animal\obj\Debug\animal.exe
+D:\Desktop\animal\animal\obj\Debug\animal.pdb
